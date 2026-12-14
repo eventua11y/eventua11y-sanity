@@ -17,7 +17,7 @@
   ],
   "dependencies": {
     "@sanity/cross-dataset-duplicator": "^2.1.10",
-    "@sanity/google-maps-input": "^6.1.18",
+    "@sanity/google-maps-input": "^7.0.1",
     "@sanity/vision": "^6.25.0",
     "esbuild": "^0.28.2",
     "react": "^19.3.1",
